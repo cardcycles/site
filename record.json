@@ -1,9 +1,82 @@
 {
  "schema": "cycle-record-list/1",
- "generated_on": "2026-11-17",
+ "generated_on": "2026-11-24",
  "note": "The Cycle Record. Each entry's fingerprint is the SHA-256 of record/NNNN/entry.json. Anyone may keep copies.",
  "disclaimer": "CardCycles provides educational market analytics and risk intelligence, not financial, investment, tax, or legal advice. CardCycles is unofficial and is not affiliated with The Pokémon Company, Nintendo, Creatures, or Game Freak.",
  "entries": [
+  {
+   "schema": "cycle-record-envelope/1",
+   "seq": 8,
+   "entry": {
+    "corrects": null,
+    "missed_weeks": [],
+    "notes": [
+     "INSUFFICIENT_DATA"
+    ],
+    "prev_chain_hash": "3b96c77c7e8c1b6a24bda5dc6c2ecc46121dea0b3fce652b9aa3705f08398538",
+    "schema": "cycle-record/1",
+    "sealed_at": "2026-11-23T15:17:52Z",
+    "sealed_items": [
+     {
+      "label": "Sealed item A",
+      "sha256": "6df44804815ec36b0dfcd76b7814a19a4d8c6739de081e7997812d15f8139fc6"
+     },
+     {
+      "label": "Sealed item B",
+      "sha256": "1ef7807d741b496f765520e32c82a6ece123e99a70bf66380b2477343dfe2d8c"
+     },
+     {
+      "label": "Sealed item C",
+      "sha256": "f3c2268b0e409597cc640b8354d0d7d47186aed3c3522a92a85733b52a371b40"
+     },
+     {
+      "label": "Private seal",
+      "sha256": "70fae279308a0a1b307999d001fb698c760e14b2e1a7df1c3610c2e306718783"
+     }
+    ],
+    "seq": 8,
+    "week_start": "2026-11-23"
+   },
+   "entry_hash": "232b6a02922e9c6b8130c2ae7c9f6eb53d3a33d07ce24fc04fb6d705681578e7",
+   "chain_hash": "fb8d1bb3a723769a394820035692e2aa4c0f42d660e93a60e057e8071da4ee32",
+   "public_context": {
+    "public_interest": {
+     "item": "Sealed item A",
+     "opened": {
+      "content": {
+       "agent": "user",
+       "article": "Pokémon Trading Card Game",
+       "avg_daily_views": 854,
+       "change_pct": "+9.1",
+       "compare_avg_daily_views": 783,
+       "compare_month": "2025-10",
+       "data_through": "2026-11-22",
+       "license": "CC0",
+       "month": "2026-10",
+       "project": "en.wikipedia",
+       "reading": "public_interest",
+       "source": "Wikimedia pageviews"
+      },
+      "salt": "6e018d66515327fe37d9e7f81a76b393edf08bf9b353e87aa797cf0f779cfc3e"
+     },
+     "publication_status": "published"
+    }
+   },
+   "timestamp_proof": {
+    "file": "entry.json.ots",
+    "state": "complete",
+    "requested_on": "2026-11-23",
+    "completed_on": "2026-11-24",
+    "verified_on": "2026-11-24",
+    "attested_at": "2026-11-23T15:44:57Z",
+    "pending_reason": null,
+    "verification": "verified",
+    "entry_sha256": "232b6a02922e9c6b8130c2ae7c9f6eb53d3a33d07ce24fc04fb6d705681578e7",
+    "proof_sha256": "c974f877758448dd7f588fa22218551437ffbb1829c5fa872243c4fa6f568e3c"
+   },
+   "study": [],
+   "disclaimer": "CardCycles provides educational market analytics and risk intelligence, not financial, investment, tax, or legal advice. CardCycles is unofficial and is not affiliated with The Pokémon Company, Nintendo, Creatures, or Game Freak."
+  },
   {
    "schema": "cycle-record-envelope/1",
    "seq": 7,
@@ -586,12 +659,22 @@
    "reveal_fingerprint": "4af99eaa173dc0bf309aa83238c9b15fa11843ed9559cad88e18c9f6dc5a5055",
    "schema": "cycle-record-opening/1",
    "event_fingerprint": "6df002206633d59fbfb9e09df85f748c9e28056ca543cc44a32a19a497169e01"
+  },
+  {
+   "entry_seq": 8,
+   "event_seq": 8,
+   "first_published_at": "2026-11-24T03:02:28Z",
+   "item_label": "Sealed item A",
+   "prior_event_fingerprint": "6df002206633d59fbfb9e09df85f748c9e28056ca543cc44a32a19a497169e01",
+   "reveal_fingerprint": "6df44804815ec36b0dfcd76b7814a19a4d8c6739de081e7997812d15f8139fc6",
+   "schema": "cycle-record-opening/1",
+   "event_fingerprint": "748fe76e5af554ab796f337d22841acd65dc3f211873ca54f9a5f2dd7735deb7"
   }
  ],
  "openings_meta": {
   "schema": "cycle-record-opening-list/1",
-  "count": 7,
-  "head_fingerprint": "6df002206633d59fbfb9e09df85f748c9e28056ca543cc44a32a19a497169e01"
+  "count": 8,
+  "head_fingerprint": "748fe76e5af554ab796f337d22841acd65dc3f211873ca54f9a5f2dd7735deb7"
  },
  "study": [],
  "instrument": {
